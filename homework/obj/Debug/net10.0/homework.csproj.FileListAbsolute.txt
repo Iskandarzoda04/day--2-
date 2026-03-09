@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\home task d.2\homework\bin\Debug\net10.0\homework.exe
+C:\Users\user\Desktop\home task d.2\homework\bin\Debug\net10.0\homework.deps.json
+C:\Users\user\Desktop\home task d.2\homework\bin\Debug\net10.0\homework.runtimeconfig.json
+C:\Users\user\Desktop\home task d.2\homework\bin\Debug\net10.0\homework.dll
+C:\Users\user\Desktop\home task d.2\homework\bin\Debug\net10.0\homework.pdb
+C:\Users\user\Desktop\home task d.2\homework\obj\Debug\net10.0\homework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\home task d.2\homework\obj\Debug\net10.0\homework.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\home task d.2\homework\obj\Debug\net10.0\homework.AssemblyInfo.cs
+C:\Users\user\Desktop\home task d.2\homework\obj\Debug\net10.0\homework.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\home task d.2\homework\obj\Debug\net10.0\homework.dll
+C:\Users\user\Desktop\home task d.2\homework\obj\Debug\net10.0\refint\homework.dll
+C:\Users\user\Desktop\home task d.2\homework\obj\Debug\net10.0\homework.pdb
+C:\Users\user\Desktop\home task d.2\homework\obj\Debug\net10.0\homework.genruntimeconfig.cache
+C:\Users\user\Desktop\home task d.2\homework\obj\Debug\net10.0\ref\homework.dll
